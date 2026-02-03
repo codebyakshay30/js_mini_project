@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Global Zone Scheduler</title>
+</head>
+<body>
+
+<h1>Global Zone Scheduler</h1>
+
+<label>Scheduling From (Your Country):</label><br>
+<select id="fromCountry">
+    <option value="">Select Country</option>
+    <option value="Asia/Kolkata">India</option>
+    <option value="Europe/London">UK (London)</option>
+    <option value="America/New_York">USA (New York)</option>
+    <option value="Australia/Sydney">Australia (Sydney)</option>
+</select><br><br>
+
+<label>Select Date:</label><br>
+<input type="date" id="date"><br><br>
+
+<label>Select Time:</label><br>
+<input type="time" id="time"><br><br>
+
+<hr>
+
+<label>Member Name:</label><br>
+<input type="text" id="memberName"><br><br>
+
+<label>Member Country:</label><br>
+<select id="memberCountry">
+    <option value="">Select Country</option>
+    <option value="Asia/Kolkata">India</option>
+    <option value="Europe/London">UK (London)</option>
+    <option value="America/New_York">USA (New York)</option>
+    <option value="Australia/Sydney">Australia (Sydney)</option>
+</select><br><br>
+
+<button onclick="addMember()">Add Member</button>
+
+<hr>
+
+<button onclick="convertTime()">Convert Meeting Time</button>
+
+<h3 id="result"></h3>
+
+<script src="script.js"></script>
+</body>
+</html>
